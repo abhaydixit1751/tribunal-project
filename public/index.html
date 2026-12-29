@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tribunal: the Jon Snow case</title>
+<meta name="description" content="Four AI advocates argue whether Jon Snow was justified in killing Daenerys Targaryen. Three AI judges rule on it separately.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <svg viewBox="0 0 1200 620" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8d8f90"/><stop offset="1" stop-color="#d9d3ca"/></linearGradient>
+      <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b9b3ab"/><stop offset="1" stop-color="#7c7773"/></linearGradient>
+    </defs>
+    <rect width="1200" height="620" fill="url(#sky)"/>
+    <path fill="#a9a6a2" d="M560 470V300l24-18v-60l18-34 18 34v50l30 12v-90l22-40 22 40v110l40 14v-66l16-26 16 26v84l60 10V250l20-36 20 36v100l54 16v-52l18-26 18 26v156z"/>
+    <path fill="#4b484a" d="M1200 0H1010l30 80-22 58 40 60-10 90 26 60-8 132h134z"/>
+    <path fill="#3a3739" d="M1200 0h-86l14 110-18 70 22 90-10 210h78z"/>
+    <path fill="#8a1f1d" d="M1130 0h50v230l-25-24-25 24z"/>
+    <path fill="#6d1615" d="M1155 0h25v230l-25-24z"/>
+    <path fill="url(#floor)" d="M0 470h1200v150H0z"/>
+    <g transform="translate(216 83) scale(.85)">
+    <path fill="#605b5b" d="M690 520h300l34 34H656zM716 494h248l26 26H690z"/>
+    <path fill="#7a7473" d="M690 520h300l6 6H684zM716 494h248l6 6H710z"/>
+    <g id="blades" fill="#2b292c"></g>
+    <path fill="#2b292c" d="M764 494V396h152v98z"/>
+    <path fill="#1f1d20" d="M744 494v-86l34-10v96zM936 494v-86l-34-10v96z"/>
+    <path fill="#47444a" d="M778 416h124l10 18H768z"/>
+    <path fill="#6f6a68" opacity=".7" d="M656 554h368l-190 40H470z"/>
+    </g>
+    <g id="ash" fill="#f4f1ec"></g>
+  </svg>
+  <div class="hero-text">
+    <h1>Was Jon Snow justified in killing Daenerys Targaryen?</h1>
+    <p>Four AI advocates argue the case. Three AI judges rule on it, each one alone. Their verdicts are never merged into a single answer.</p>
+  </div>
+</header>
+
+<nav class="controls" aria-label="Version">
+  <fieldset>
+    <legend>Who plays the seven parts?</legend>
+    <label><input type="radio" name="version" value="1" id="version-1" checked><span>Version 1: one model</span></label>
+    <label><input type="radio" name="version" value="2" id="version-2"><span>Version 2: seven models</span></label>
+  </fieldset>
+  <button id="run" type="button" disabled>Run it live</button>
+  <p id="status" role="status">Loading the case.</p>
+</nav>
+
+<main>
+  <section class="rulings" aria-labelledby="rulings-title">
+    <h2 id="rulings-title">Three separate rulings</h2>
+    <p class="intro">Each judge read the charge sheet and all four arguments. No judge saw another judge’s ruling.</p>
+    <div id="judges" class="columns"></div>
+  </section>
+
+  <section class="arguments" aria-labelledby="arguments-title">
+    <h2 id="arguments-title">The arguments</h2>
+    <p class="intro">Each advocate worked alone from the same charge sheet. Red numbers point to the agreed facts below.</p>
+    <div class="sides">
+      <div><h3>Defense</h3><div id="defense"></div></div>
+      <div><h3>Prosecution</h3><div id="prosecution"></div></div>
+    </div>
+  </section>
+
+  <section class="record" aria-labelledby="facts-title">
+    <div>
+      <h2 id="facts-title">Agreed facts</h2>
+      <ol id="facts"></ol>
+    </div>
+    <div>
+      <h2>Open questions</h2>
+      <ol id="questions"></ol>
+    </div>
+  </section>
+
+  <section class="compare" aria-labelledby="compare-title">
+    <h2 id="compare-title">Did changing the models change the rulings?</h2>
+    <p class="intro">The charge sheet, profiles, sequence and formats are the same in both versions. Only the models differ.</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th scope="col">Judge</th><th scope="col">Version 1</th><th scope="col">Version 2</th></tr></thead>
+        <tbody id="comparison"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Case TRB-JS-001, from the ASE26 course asset pack, based on the HBO series Game of Thrones. The judge profiles turn ideas from books by Kant, Mill and Arendt into working rules. They do not speak for those authors. All arguments and rulings are written by AI models.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
