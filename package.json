@@ -1,0 +1,14 @@
+{
+  "name": "tribunal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Four AI advocates argue the Jon Snow case. Three AI judges rule on it separately.",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env scripts/dev.js",
+    "tribunal": "node --env-file-if-exists=.env scripts/run.js",
+    "models": "node --env-file-if-exists=.env scripts/check-models.js",
+    "test": "node --test"
+  }
+}
