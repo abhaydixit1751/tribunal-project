@@ -4,6 +4,18 @@ Was Jon Snow justified in killing Daenerys Targaryen? Four AI advocates argue th
 
 This is the ASE26 running course project, case TRB-JS-001.
 
+**Live site:** https://tribunal-fawn.vercel.app
+
+## Saved rulings, 29 December 2026
+
+| Judge | Version 1 | Version 2 |
+| --- | --- | --- |
+| Judge A, Duty and Right | NOT JUSTIFIED | NOT JUSTIFIED |
+| Judge B, Harm and Liberty | JUSTIFIED | JUSTIFIED |
+| Judge C, Power and Responsibility | NOT JUSTIFIED | JUSTIFIED |
+
+Only Judge C ruled differently. Each version was run once, so this does not show that the change of models caused it. The same model can also rule differently from one run to the next, and in version 2 the judges read different arguments. The full, unedited text is in `public/runs/`.
+
 ## How it works
 
 1. Each of the four advocates gets the same charge sheet and argues in a separate model call.
